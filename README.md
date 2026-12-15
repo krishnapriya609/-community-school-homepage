@@ -46,7 +46,7 @@ community-school-homepage/
 4. Explore the Community School Homepage.
 
 ## 🌐 Live Demo
-[View Community School Homepage](YOUR-GITHUB-PAGES-LINK)
+[View Community School Homepage](https://krishnapriya609.github.io/-community-school-homepage/)
 
 ## 🎯 Learning Outcome
 Through this project, I gained practical experience in HTML structuring and CSS text styling. I also learned how to improve webpage readability, create navigation menus, apply hover effects, and make webpages responsive.
